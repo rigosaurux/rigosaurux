@@ -1,4 +1,4 @@
-- 👋 Hola soy al GatoWeon
+- 👋 Hola soy el GatoWeon
 - 👀 estoy interesado en la informática y el arte
 - 😎 me gustaría aprender mas en esta comunidad para poder enseñarle a mas personas
 - 📫 pueden contactarme en instagram @SuperGatoWeon64
